@@ -1,2 +1,1 @@
-# base-create-token
-base-create-token
+# My Simple Web Project
